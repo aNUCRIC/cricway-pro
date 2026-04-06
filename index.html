@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Ultra Cricway</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h2>CRICWAY PRO</h2>
+  <div id="bal">₹0</div>
+</header>
+
+<div class="tabs">
+  <button onclick="showTab('home')">HOME</button>
+  <button onclick="showTab('match')">MATCH</button>
+  <button onclick="showTab('team')">MY TEAM</button>
+  <button onclick="showTab('profile')">PROFILE</button>
+</div>
+
+<!-- HOME -->
+<section id="home">
+  <h3>Welcome</h3>
+  <button onclick="addMoney()">Deposit ₹100</button>
+</section>
+
+<!-- MATCH -->
+<section id="match" class="hide"></section>
+
+<!-- TEAM -->
+<section id="team" class="hide">
+  <h3>Select Players</h3>
+  <div id="players"></div>
+</section>
+
+<!-- PROFILE -->
+<section id="profile" class="hide">
+  <h3 id="username"></h3>
+</section>
+
+<script src="data.js"></script>
+<script src="script.js"></script>
+
+</body>
+</html>
